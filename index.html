@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DRESS NAIJA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>👗 DRESS NAIJA</h1>
+  <p>Every Tribe. Every Cloth. One App. 🇳🇬</p>
+  <p>Ask me if the cloth is okay - 09130817724</p>
+</header>
+
+<div class="finder">
+  <h2>🤔 You no know wetin to wear?</h2>
+  <textarea id="descInput" placeholder="E.g: I be Edo bride, wedding Saturday"></textarea>
+  <div class="row">
+    <select id="genderInput"><option value="woman">For Woman</option><option value="man">For Man</option></select>
+    <select id="cultureInput">
+      <option value="any">Any Culture</option>
+      <option value="yoruba">Yoruba</option>
+      <option value="igbo">Igbo</option>
+      <option value="hausa">Hausa</option>
+      <option value="edo">Edo</option>
+      <option value="efik">Efik</option>
+      <option value="tiv">Tiv</option>
+      <option value="ijaw">Ijaw</option>
+      <option value="kanuri">Kanuri</option>
+      <option value="nupe">Nupe</option>
+      <option value="urhobo">Urhobo</option>
+    </select>
+  </div>
+  <button id="findBtn">✨ Find My Style</button>
+  <div id="suggestion"></div>
+</div>
+
+<div class="filters">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="Yoruba">Yoruba</button>
+  <button class="filter-btn" data-filter="Igbo">Igbo</button>
+  <button class="filter-btn" data-filter="Hausa">Hausa</button>
+  <button class="filter-btn" data-filter="Edo">Edo</button>
+  <button class="filter-btn" data-filter="Efik">Efik</button>
+  <button class="filter-btn" data-filter="Tiv">Tiv</button>
+  <button class="filter-btn" data-filter="Ijaw">Ijaw</button>
+  <button class="filter-btn" data-filter="Kanuri">Kanuri</button>
+  <button class="filter-btn" data-filter="Nupe">Nupe</button>
+  <button class="filter-btn" data-filter="Urhobo">Urhobo</button>
+  <button class="filter-btn" data-filter="General">General</button>
+</div>
+
+<div class="masonry" id="board">
+  <div class="pin" data-cat="Yoruba"><img src="images/IMG-20261202-WA6617.jpg"><p>Aso Oke + Gele</p><span class="tag">Yoruba</span><p class="about"><b>About:</b> Royal Yoruba cloth woven by hand, thick and shiny. For Owambe, wedding, naming.</p><p class="wear"><b>How to wear:</b> Wrap wrapper round waist, wear Buba on top, tie big Gele for head. Wear coral beads + earrings.</p><button class="ask-btn" data-name="Aso Oke + Gele">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Yoruba"><img src="images/IMG-20261202-WA8272.jpg"><p>Agbada + Fila</p><span class="tag">Yoruba</span><p class="about"><b>About:</b> Big flowing Yoruba agbada for men. E show respect and big man status.</p><p class="wear"><b>How to wear:</b> Wear long sleeve shirt + trouser inside, put Agbada on top, wear Fila cap. Wear loafers or sandals.</p><button class="ask-btn" data-name="Agbada + Fila">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Yoruba"><img src="images/IMG-20261202-WA1730.jpg"><p>Adire Gown</p><span class="tag">Yoruba</span><p class="about"><b>About:</b> Adire na tie-and-dye cloth from Abeokuta. Light, colourful, good for everyday and party.</p><p class="wear"><b>How to wear:</b> Wear as free gown or fitted gown. Tie small head tie or leave hair. Wear flat sandals.</p><button class="ask-btn" data-name="Adire Gown">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Yoruba"><img src="images/IMG-20261202-WA4192.jpg"><p>Buba & Wrapper</p><span class="tag">Yoruba</span><p class="about"><b>About:</b> Classic Yoruba woman wear. Buba na the top, wrapper na the down. Simple but elegant.</p><p class="wear"><b>How to wear:</b> Tie wrapper tight round waist, wear Buba loose on top, tie Gele. Wear beads.</p><button class="ask-btn" data-name="Buba & Wrapper">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Igbo"><img src="images/IMG-20261202-WA7701.jpg"><p>George Wrapper</p><span class="tag">Igbo</span><p class="about"><b>About:</b> George na shiny thick wrapper for Igbo women. For wedding and big occasion.</p><p class="wear"><b>How to wear:</b> Tie 2 wrappers - one for waist, one for shoulder. Wear blouse, coral beads, coral crown if bride.</p><button class="ask-btn" data-name="George Wrapper">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Igbo"><img src="images/IMG-20261202-WA0046.jpg"><p>Isiagu + Red Cap</p><span class="tag">Igbo</span><p class="about"><b>About:</b> Isiagu na Igbo chief wear for men. Red cap mean say you be titled man.</p><p class="wear"><b>How to wear:</b> Wear Isiagu top, wrapper or trouser down, put Red Cap. Hold walking stick. Wear beads.</p><button class="ask-btn" data-name="Isiagu + Red Cap">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Igbo"><img src="images/IMG-20261202-WA2788.jpg"><p>Akwete Cloth</p><span class="tag">Igbo</span><p class="about"><b>About:</b> Akwete na hand-woven cloth from Abia. Strong, colourful, full of pattern.</p><p class="wear"><b>How to wear:</b> Tie as wrapper for woman or sew as top/gown. Man fit wear as wrapper with shirt. Wear beads.</p><button class="ask-btn" data-name="Akwete Cloth">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Hausa"><img src="images/IMG-20261202-WA5666.jpg"><p>Kaftan</p><span class="tag">Hausa</span><p class="about"><b>About:</b> Long free Kaftan for North. E cover body well, e cool for hot weather.</p><p class="wear"><b>How to wear:</b> Wear Kaftan on top of inner wear, wear cap. Man wear sandals, woman wear veil + earrings.</p><button class="ask-btn" data-name="Kaftan">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Hausa"><img src="images/IMG-20261202-WA7808.jpg"><p>Danshiki</p><span class="tag">Hausa</span><p class="about"><b>About:</b> Danshiki na short loose top with embroidery for chest. Good for everyday and Friday prayer.</p><p class="wear"><b>How to wear:</b> Wear Danshiki with trouser or wrapper. Wear cap. Wear sandals.</p><button class="ask-btn" data-name="Danshiki">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Edo"><img src="images/IMG-20261202-WA1827.jpg"><p>Edo Bride - Coral</p><span class="tag">Edo</span><p class="about"><b>About:</b> Edo bride cloth. Coral beads na the crown of Benin kingdom. E mean royalty.</p><p class="wear"><b>How to wear:</b> Wear coral crown (Okuku), full coral beads for neck and hand, tie wrapper + blouse. Wear nice sandals.</p><button class="ask-btn" data-name="Edo Bride - Coral">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Edo"><img src="images/IMG-20261202-WA5407.jpg"><p>Edo Groom - Coral</p><span class="tag">Edo</span><p class="about"><b>About:</b> Edo groom cloth. Coral beads show say you be Benin prince.</p><p class="wear"><b>How to wear:</b> Wear white shirt + wrapper, put coral beads for neck, wear coral cap, hold staff.</p><button class="ask-btn" data-name="Edo Groom - Coral">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Efik"><img src="images/IMG-20261202-WA8801.jpg"><p>Calabar Bride</p><span class="tag">Efik</span><p class="about"><b>About:</b> Efik/Calabar bride wear. Beaded blouse + wrapper, very colourful and royal.</p><p class="wear"><b>How to wear:</b> Wear beaded blouse, tie wrapper, put beaded crown, wear plenty beads for neck and hand.</p><button class="ask-btn" data-name="Calabar Bride">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Efik"><img src="images/IMG-20261202-WA8691.jpg"><p>Efik Groom</p><span class="tag">Efik</span><p class="about"><b>About:</b> Efik groom wear. White shirt + wrapper + beads, clean and royal.</p><p class="wear"><b>How to wear:</b> Wear white long sleeve, tie wrapper, put beads, wear cap. Hold walking stick.</p><button class="ask-btn" data-name="Efik Groom">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Tiv"><img src="images/IMG-20261202-WA1375.jpg"><p>Tiv Cloth</p><span class="tag">Tiv</span><p class="about"><b>About:</b> Tiv cloth na black and white striped woven cloth. E be identity of Tiv people.</p><p class="wear"><b>How to wear:</b> Woman tie as wrapper + blouse + head tie. Man wear as wrapper + shirt + cap.</p><button class="ask-btn" data-name="Tiv Cloth">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Ijaw"><img src="images/IMG-20261202-WA6763.jpg"><p>Ijaw / Kalabari</p><span class="tag">Ijaw</span><p class="about"><b>About:</b> Ijaw/Kalabari cloth. George + coral, for wedding and festival for Rivers/Bayelsa.</p><p class="wear"><b>How to wear:</b> Tie George wrapper, wear blouse, put coral beads + head tie. Man wear Etibo + wrapper + hat.</p><button class="ask-btn" data-name="Ijaw / Kalabari">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Kanuri"><img src="images/IMG-20261202-WA0123.jpg"><p>Kanuri Boubou</p><span class="tag">Kanuri</span><p class="about"><b>About:</b> Kanuri big Boubou from Borno. Wide and flowing, e show royalty.</p><p class="wear"><b>How to wear:</b> Wear inner shirt + trouser, put big Boubou on top, wear cap. Wear sandals.</p><button class="ask-btn" data-name="Kanuri Boubou">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Nupe"><img src="images/IMG-20261202-WA4650.jpg"><p>Nupe Woven</p><span class="tag">Nupe</span><p class="about"><b>About:</b> Nupe woven cloth from Niger State. Hand-woven, strong pattern, for wedding.</p><p class="wear"><b>How to wear:</b> Woman tie as wrapper + blouse + head tie. Man wear as Agbada or wrapper + cap.</p><button class="ask-btn" data-name="Nupe Woven">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="Urhobo"><img src="images/IMG-20261202-WA7606.jpg"><p>Urhobo George</p><span class="tag">Urhobo</span><p class="about"><b>About:</b> Urhobo George for Delta. Shiny George + coral beads for bride.</p><p class="wear"><b>How to wear:</b> Tie George wrapper, wear blouse, put coral beads + head tie. Wear earrings.</p><button class="ask-btn" data-name="Urhobo George">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="General"><img src="images/IMG-20261202-WA2797.jpg"><p>Ankara Gown</p><span class="tag">General</span><p class="about"><b>About:</b> Ankara na colourful wax print wey everybody for Naija dey wear. Fit any party.</p><p class="wear"><b>How to wear:</b> Wear as gown, skirt and blouse, or jumpsuit. Tie head tie if you want. Wear heels or sandals.</p><button class="ask-btn" data-name="Ankara Gown">💬 Ask if this cloth is okay?</button></div>
+  <div class="pin" data-cat="General"><img src="images/IMG-20261202-WA3370.jpg"><p>Senator Set</p><span class="tag">General</span><p class="about"><b>About:</b> Senator set na clean top + trouser for men. Simple, sharp, fit church, wedding, office.</p><p class="wear"><b>How to wear:</b> Wear Senator top + matching trouser, wear loafers or sandals. No cap needed, but you fit wear cap.</p><button class="ask-btn" data-name="Senator Set">💬 Ask if this cloth is okay?</button></div>
+</div>
+
+<a class="whatsapp-float" href="https://wa.me/2349130817724?text=Hello%20DRESS%20NAIJA%2C%20I%20want%20to%20ask%20if%20this%20cloth%20is%20okay" target="_blank">💬 Ask Me - 09130817724</a>
+
+<script src="script.js"></script>
+</body>
+  </html>
