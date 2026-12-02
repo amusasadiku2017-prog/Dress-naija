@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #FFF5F5; padding-bottom: 80px; }
+header { background: #111; color: white; padding: 20px; text-align: center; }
+header h1 { margin: 0; color: #FFD700; font-size: 28px; }
+header p { color: #ddd; margin: 5px 0 0; }
+.finder { background: #111; color: white; margin: 12px; padding: 18px; border-radius: 15px; text-align: center; }
+.finder h2 { color: #FFD700; margin: 0 0 5px; }
+.finder textarea { width: 100%; height: 80px; padding: 12px; border-radius: 12px; border: none; }
+.finder .row { display: flex; gap: 8px; margin: 10px 0; }
+.finder select { flex: 1; padding: 11px; border-radius: 20px; border: none; }
+#findBtn { padding: 12px; background: #FFD700; border: none; border-radius: 20px; font-weight: bold; cursor: pointer; width: 100%; }
+#suggestion { background: white; color: #111; border-radius: 12px; padding: 15px; margin-top: 12px; display: none; text-align: left; }
+#suggestion .ask-link { display: block; margin-top: 10px; background: #25D366; color: white; text-align: center; padding: 11px; border-radius: 20px; text-decoration: none; font-weight: bold; }
+.filters { display: flex; overflow-x: auto; padding: 12px; gap: 6px; }
+.filter-btn { flex-shrink: 0; padding: 8px 16px; border-radius: 20px; border: 1px solid #ddd; background: white; cursor: pointer; }
+.filter-btn.active { background: #111; color: white; }
+.masonry { columns: 2; column-gap: 12px; padding: 12px; }
+@media (min-width: 600px) { .masonry { columns: 3; } }
+.pin { break-inside: avoid; margin-bottom: 14px; border-radius: 15px; overflow: hidden; background: white; box-shadow: 0 2px 8px rgba(0,0,0,0.1); padding-bottom: 12px; }
+.pin img { width: 100%; display: block; min-height: 180px; object-fit: cover; background: #eee; }
+.pin p { padding: 10px 10px 5px; margin: 0; font-weight: bold; font-size: 14px; }
+.tag { font-size: 11px; background: #FFD700; padding: 3px 8px; border-radius: 10px; margin-left: 10px; display: inline-block; }
+.about, .wear { padding: 5px 10px 0; margin: 0; font-size: 13px; color: #444; line-height: 1.4; text-align: left; font-weight: normal; }
+.wear { padding-bottom: 2px; }
+.ask-btn { margin: 10px 10px 0; padding: 9px 10px; border: none; background: #25D366; color: white; border-radius: 20px; cursor: pointer; font-weight: bold; width: calc(100% - 20px); }
+.whatsapp-float { position: fixed; bottom: 15px; left: 50%; transform: translateX(-50%); background: #25D366; color: white; padding: 13px 20px; border-radius: 30px; text-decoration: none; font-weight: bold; box-shadow: 0 4px 12px rgba(0,0,0,0.3); white-space: nowrap; z-index: 99; }
